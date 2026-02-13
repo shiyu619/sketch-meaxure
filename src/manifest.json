@@ -66,6 +66,13 @@
       "script": "mark_bundle.js"
     },
     {
+      "name": "导出并上传（Files Preview）",
+      "identifier": "commandExportAndUploadFilesPreview",
+      "shortcut": "",
+      "handler": "commandExportAndUploadFilesPreview",
+      "script": "mark_bundle.js"
+    },
+    {
       "name": "切换隐藏",
       "identifier": "commandHidden",
       "shortcut": "ctrl shift h",
@@ -142,6 +149,7 @@
       "commandExportable",
       "-",
       "commandExport",
+      "commandExportAndUploadFilesPreview",
       "-",
       "commandHidden",
       "commandLocked",

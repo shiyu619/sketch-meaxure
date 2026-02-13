@@ -12,6 +12,14 @@ declare const NSMutableArray
 declare const NSAlert
 declare const NSAlertDefaultReturn
 declare const NSAlertAlternateReturn
+declare const NSTextField
+declare const NSSecureTextField
+declare const NSPasteboard
+declare const NSPasteboardTypeString
+declare const NSTask
+declare const NSPipe
+declare const NSUTF8StringEncoding
+declare const NSFileModificationDate
 declare const MOClassDescription;
 declare function NSClassFromString(string);
 declare function NSSelectorFromString(string);
@@ -110,6 +118,7 @@ declare namespace NSWorkspace {
 
 declare interface FileManager {
     fileExistsAtPath(path: string): boolean;
+    attributesOfItemAtPath_error(...args): any;
     createDirectoryAtPath_withIntermediateDirectories_attributes_error(...args);
 }
 

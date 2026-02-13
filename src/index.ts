@@ -8,6 +8,7 @@ import { logger } from "./meaxure/common/logger";
 import { markToolbar } from "./meaxure/panels/toolbar";
 import { openURL } from "./meaxure/helpers/helper";
 import { exportSpecification } from "./meaxure/export";
+import { exportAndUploadFilesPreview } from "./meaxure/integrations/filesPreview";
 import { markNote } from "./meaxure/note";
 import { markPropertiesAll } from "./meaxure/properties";
 import { markOverlays } from "./meaxure/overlay";
@@ -47,6 +48,7 @@ export function commandHidden(context?) { runAndCatch(toggleHidden, context); }
 export function commandLocked(context?) { runAndCatch(toggleLocked, context); }
 export function commandClear(context?) { runAndCatch(clearAllMarks, context); }
 export function commandExport(context?) { runAndCatch(exportSpecification, context); }
+export function commandExportAndUploadFilesPreview(context?) { runAndCatch(exportAndUploadFilesPreview, context); }
 export function commandRenameOldMarkers(context?) { runAndCatch(renameOldMarkers, context); }
 export function commandRunScript(context?) { runAndCatch(runScript, context); }
 export function linkFeedback(context?) { runAndCatch(openURL, context, "https://gitee.com/hubzyy/sketch-meaxure/issues"); }

@@ -6,6 +6,7 @@ import { sketch } from "..";
 import { savePanel } from "./savePanel";
 import { confirm } from "./confirm";
 import { showFiles } from "./finder";
+import { prompt, promptSecure } from "./prompt";
 
 declare module 'sketch/sketch' {
     namespace _Sketch {
@@ -13,6 +14,8 @@ declare module 'sketch/sketch' {
             savePanel(title: string, nameFieldLabel: string, prompt: string, canCreateDirectories: boolean, fileName: string): string;
             confirm(title: string, prompt: string, defaultButton?: string, alternateButton?: string): boolean;
             showFiles(files: string[]): void;
+            prompt(title: string, prompt: string, defaultValue?: string): string;
+            promptSecure(title: string, prompt: string, defaultValue?: string): string;
         }
     }
 }
@@ -22,4 +25,6 @@ export function extendUI() {
     target.savePanel = savePanel;
     target.confirm = confirm;
     target.showFiles = showFiles;
+    target.prompt = prompt;
+    target.promptSecure = promptSecure;
 }
